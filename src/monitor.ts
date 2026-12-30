@@ -1,6 +1,6 @@
 import { createChannelPairingController } from "openclaw/plugin-sdk/channel-pairing";
 import { dispatchInboundDirectDm, resolveInboundDirectDmAccessWithRuntime } from "openclaw/plugin-sdk/channel-inbound";
-import type { OpenClawConfig, PluginRuntime } from "openclaw/plugin-sdk/core";
+import type { OpenClawConfig, PluginRuntime } from "openclaw/plugin-sdk/channel-core";
 import { getVkTeamsEvents, getVkTeamsSelf } from "./api.js";
 import { getVkTeamsAttachments, loadVkTeamsAttachments } from "./inbound-attachments.js";
 import { sendVkTeamsText } from "./send.js";

@@ -1,4 +1,4 @@
-import { defineChannelPluginEntry } from "openclaw/plugin-sdk/core";
+import { defineChannelPluginEntry } from "openclaw/plugin-sdk/channel-core";
 import { vkTeamsPlugin } from "./src/channel.js";
 import { setVkTeamsRuntime } from "./src/runtime.js";
 

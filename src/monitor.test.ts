@@ -1,6 +1,6 @@
 import { beforeEach, expect, it, vi } from "vitest";
 import { dispatchInboundDirectDm, resolveInboundDirectDmAccessWithRuntime } from "openclaw/plugin-sdk/channel-inbound";
-import type { PluginRuntime } from "openclaw/plugin-sdk/core";
+import type { PluginRuntime } from "openclaw/plugin-sdk/channel-core";
 import { saveRemoteMedia } from "openclaw/plugin-sdk/media-runtime";
 import { getVkTeamsEvents, getVkTeamsFileInfo, getVkTeamsSelf } from "./api.js";
 import { monitorVkTeamsProvider } from "./monitor.js";

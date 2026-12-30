@@ -1,4 +1,4 @@
-import { buildChannelOutboundSessionRoute, stripChannelTargetPrefix, stripTargetKindPrefix, } from "openclaw/plugin-sdk/core";
+import { buildChannelOutboundSessionRoute, stripChannelTargetPrefix, stripTargetKindPrefix, } from "openclaw/plugin-sdk/channel-core";
 const VK_GROUP_CHAT_PEER_ID_MIN = 2_000_000_000;
 function parseVkPeerTarget(raw) {
     const withoutProvider = stripChannelTargetPrefix(raw, "vkteams");

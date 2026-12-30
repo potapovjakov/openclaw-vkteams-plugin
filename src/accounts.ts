@@ -3,7 +3,7 @@ import {
   resolveMergedAccountConfig,
 } from "openclaw/plugin-sdk/account-helpers";
 import { normalizeAccountId } from "openclaw/plugin-sdk/account-id";
-import type { OpenClawConfig } from "openclaw/plugin-sdk/core";
+import type { OpenClawConfig } from "openclaw/plugin-sdk/channel-core";
 import { resolveVkTeamsToken } from "./token.js";
 import type { ResolvedVkTeamsAccount, VkTeamsAccountConfig, VkTeamsConfig } from "./types.js";
 

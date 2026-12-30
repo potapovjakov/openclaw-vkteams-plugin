@@ -6,7 +6,7 @@ import { sendVkTeamsText } from "./send.js";
 import type { ResolvedVkTeamsAccount } from "./types.js";
 
 export async function notifyVkTeamsPairingApproval(params: {
-  cfg: import("openclaw/plugin-sdk/core").OpenClawConfig;
+  cfg: import("openclaw/plugin-sdk/channel-core").OpenClawConfig;
   id: string;
   accountId?: string;
 }) {
@@ -28,7 +28,7 @@ export async function sendVkTeamsTextFromRuntime(
 }
 
 export async function startVkTeamsGatewayAccount(
-  ctx: Parameters<NonNullable<NonNullable<import("openclaw/plugin-sdk/core").ChannelPlugin["gateway"]>["startAccount"]>>[0],
+  ctx: Parameters<NonNullable<NonNullable<import("openclaw/plugin-sdk/channel-core").ChannelPlugin["gateway"]>["startAccount"]>>[0],
 ) {
   const account = ctx.account as ResolvedVkTeamsAccount;
   const statusSink = createAccountStatusSink({

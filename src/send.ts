@@ -1,4 +1,4 @@
-import type { OpenClawConfig } from "openclaw/plugin-sdk/core";
+import type { OpenClawConfig } from "openclaw/plugin-sdk/channel-core";
 import { stripMarkdown } from "openclaw/plugin-sdk/text-chunking";
 import { resolveVkTeamsAccount } from "./accounts.js";
 import { normalizeApiBaseUrl, sendVkTeamsText as apiSend } from "./api.js";
